@@ -1,6 +1,7 @@
 # PartialCorrelationSpikeSlab.jl
 
 [![Build Status](https://github.com/bautistaarenaza/PartialCorrelationSpikeSlab.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/bautistaarenaza/PartialCorrelationSpikeSlab.jl/actions/workflows/CI.yml?query=branch%3Amain)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24663487.svg)](https://doi.org/10.5281/zenodo.24663487)
 
 PartialCorrelationSpikeSlab.jl implements the partial correlation spike-and-slab (PCSS) estimator of a sparse Gaussian graphical model, the graph whose edges are the nonzero partial correlations between the variables.
 
@@ -109,6 +110,9 @@ The remaining options (the continuation path, the starting point and the compari
 
 A paper describing the method is in preparation.
 This section will link to it.
+
+Each release of the package is archived on Zenodo.
+The DOI [10.5281/zenodo.24663487](https://doi.org/10.5281/zenodo.24663487) always resolves to the latest release, and the record lists the DOI of each version.
 
 ## License
 

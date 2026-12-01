@@ -23,3 +23,17 @@ keywords:
   - partial correlation
   - spike-and-slab prior
   - sparse precision matrix
+preferred-citation:
+  type: article
+  title: "A Partial Correlation Spike-and-Slab Estimator for Sparse Gaussian Graphical Models"
+  authors:
+    - given-names: Bautista
+      family-names: Arenaza
+    - given-names: Inés
+      family-names: Samengo
+    - given-names: Sebastián
+      family-names: Risau-Gusman
+  year: 2026
+  url: "https://arxiv.org/abs/2611.41577"
+  doi: "10.48550/arXiv.2611.41577"
+  notes: "arXiv:2611.41577"

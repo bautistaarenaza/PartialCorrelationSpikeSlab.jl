@@ -108,8 +108,21 @@ The remaining options (the continuation path, the starting point and the compari
 
 ## Citation
 
-A paper describing the method is in preparation.
-This section will link to it.
+If you use this package, please cite the paper that describes the method:
+
+> B. Arenaza, I. Samengo and S. Risau-Gusman. *A Partial Correlation Spike-and-Slab Estimator for Sparse Gaussian Graphical Models.* arXiv preprint [arXiv:2611.41577](https://arxiv.org/abs/2611.41577), 2026.
+
+```bibtex
+@misc{arenaza2026pcss,
+  title         = {A Partial Correlation Spike-and-Slab Estimator for Sparse {G}aussian Graphical Models},
+  author        = {Arenaza, Bautista and Samengo, In{\'e}s and Risau-Gusman, Sebasti{\'a}n},
+  year          = {2026},
+  eprint        = {2611.41577},
+  archivePrefix = {arXiv},
+  primaryClass  = {stat.ME},
+  doi           = {10.48550/arXiv.2611.41577}
+}
+```
 
 Each release of the package is archived on Zenodo.
 The DOI [10.5281/zenodo.24663487](https://doi.org/10.5281/zenodo.24663487) always resolves to the latest release, and the record lists the DOI of each version.
